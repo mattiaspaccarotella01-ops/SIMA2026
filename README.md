@@ -8,7 +8,7 @@ Non serve nessuna esperienza di programmazione. Si lavora su **Google Colab** (n
 
 Ogni incontro dura circa 2 ore:
 
-1. **Spiegazione e demo**: come si fa
+1. **Spiegazione e demo**: come si fa.
 2. **Task**: un notebook a piccoli passi. Per ogni passo trovi cosa cercare su Google; Gemini è a disposizione
 3. **Debrief**: come ha funzionato, e i concetti dietro il codice che hai scritto
 
