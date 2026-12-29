@@ -1,7 +1,7 @@
 """Obiettivo, durata e successo delle campagne Kickstarter.
 
-Autore: [NOME E COGNOME]
-Data: [DATA]
+Autore: [Mattia Spaccarotella]
+Data: [29 Dicembre 2026]
 Dati: ks-projects-201801.csv
       https://www.kaggle.com/datasets/kemical/kickstarter-projects
 Cosa fa: pulisce i dati, stima un logit a parità di settore, stampa di quanto
