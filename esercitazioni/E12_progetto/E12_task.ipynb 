@@ -2,6 +2,16 @@
   "cells": [
     {
       "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/mattiaspaccarotella01-ops/SIMA2026/blob/main/esercitazioni/E12_progetto/E12_task.ipynb%20\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "markdown",
       "id": "c4204cf2",
       "metadata": {
         "id": "c4204cf2"
@@ -104,14 +114,14 @@
     },
     {
       "cell_type": "code",
-      "execution_count": 1,
+      "execution_count": null,
       "id": "5a36c0bd",
       "metadata": {
         "colab": {
           "base_uri": "https://localhost:8080/"
         },
         "id": "5a36c0bd",
-        "outputId": "6de7f582-eb36-4da1-c058-fba4b9c8e9b7"
+        "outputId": "8b43f4db-ab77-4ced-b3f1-c07c0c407a52"
       },
       "outputs": [
         {
@@ -182,7 +192,7 @@
     },
     {
       "cell_type": "code",
-      "execution_count": 2,
+      "execution_count": null,
       "id": "6085df68",
       "metadata": {
         "id": "6085df68"
@@ -204,6 +214,21 @@
     },
     {
       "cell_type": "markdown",
+      "source": [
+        "**Cosa mi aspetto.**\n",
+        "\n",
+        "1. **Obiettivo:** più si chiede, meno si riesce, perché la cifra è più lontana e può sembrare più rischiosa.\n",
+        "2. **Durata:** non lo so in anticipo. Più giorni danno più tempo, ma possono ridurre il senso di urgenza.\n",
+        "3. **Campagne ritirate:** mi aspetto che avessero chiesto più di quelle fallite.\n",
+        "4. **Settori:** mi aspetto differenze grandi."
+      ],
+      "metadata": {
+        "id": "lKgz9POmNHkR"
+      },
+      "id": "lKgz9POmNHkR"
+    },
+    {
+      "cell_type": "markdown",
       "id": "068810a2",
       "metadata": {
         "id": "068810a2"
@@ -216,16 +241,44 @@
     },
     {
       "cell_type": "code",
-      "execution_count": 3,
+      "execution_count": null,
       "id": "500d9580",
       "metadata": {
         "colab": {
           "base_uri": "https://localhost:8080/"
         },
         "id": "500d9580",
-        "outputId": "a1febec5-a821-405b-e257-5d87a6f30258"
+        "outputId": "a0458a8b-8bc8-490d-8208-7cddb0302c2b"
       },
       "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Downloading to /root/.cache/kagglehub/datasets/kemical/kickstarter-projects/7.archive...\n"
+          ]
+        },
+        {
+          "output_type": "stream",
+          "name": "stderr",
+          "text": [
+            "100%|██████████| 36.8M/36.8M [00:00<00:00, 182MB/s]"
+          ]
+        },
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Extracting files...\n"
+          ]
+        },
+        {
+          "output_type": "stream",
+          "name": "stderr",
+          "text": [
+            "\n"
+          ]
+        },
         {
           "output_type": "stream",
           "name": "stdout",
@@ -272,13 +325,13 @@
       "metadata": {
         "colab": {
           "base_uri": "https://localhost:8080/",
-          "height": 556
+          "height": 327
         },
         "id": "PBku1cBoaA-3",
-        "outputId": "713aa380-8bcc-4d8c-840f-fb628bc59742"
+        "outputId": "a0fc3c5d-0e9a-4011-cb56-e6a7dd5a0d79"
       },
       "id": "PBku1cBoaA-3",
-      "execution_count": 4,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "execute_result",
@@ -314,7 +367,7 @@
             ],
             "text/html": [
               "\n",
-              "  <div id=\"df-d2c0c1a1-ea73-458c-973c-a68721e8c7d5\" class=\"colab-df-container\">\n",
+              "  <div id=\"df-78c7396d-d5c5-4808-bd58-2cab6cfa4d4e\" class=\"colab-df-container\">\n",
               "    <div>\n",
               "<style scoped>\n",
               "    .dataframe tbody tr th:only-of-type {\n",
@@ -447,7 +500,7 @@
               "    <div class=\"colab-df-buttons\">\n",
               "\n",
               "  <div class=\"colab-df-container\">\n",
-              "    <button class=\"colab-df-convert\" onclick=\"convertToInteractive('df-d2c0c1a1-ea73-458c-973c-a68721e8c7d5')\"\n",
+              "    <button class=\"colab-df-convert\" onclick=\"convertToInteractive('df-78c7396d-d5c5-4808-bd58-2cab6cfa4d4e')\"\n",
               "            title=\"Convert this dataframe to an interactive table.\"\n",
               "            style=\"display:none;\">\n",
               "\n",
@@ -499,12 +552,12 @@
               "\n",
               "    <script>\n",
               "      const buttonEl =\n",
-              "        document.querySelector('#df-d2c0c1a1-ea73-458c-973c-a68721e8c7d5 button.colab-df-convert');\n",
+              "        document.querySelector('#df-78c7396d-d5c5-4808-bd58-2cab6cfa4d4e button.colab-df-convert');\n",
               "      buttonEl.style.display =\n",
               "        google.colab.kernel.accessAllowed ? 'block' : 'none';\n",
               "\n",
               "      async function convertToInteractive(key) {\n",
-              "        const element = document.querySelector('#df-d2c0c1a1-ea73-458c-973c-a68721e8c7d5');\n",
+              "        const element = document.querySelector('#df-78c7396d-d5c5-4808-bd58-2cab6cfa4d4e');\n",
               "        const dataTable =\n",
               "          await google.colab.kernel.invokeFunction('convertToInteractive',\n",
               "                                                    [key], {});\n",
@@ -553,10 +606,10 @@
           "base_uri": "https://localhost:8080/"
         },
         "id": "JeARvWoucBZc",
-        "outputId": "99fce050-e35a-4cfe-de01-d568575d836b"
+        "outputId": "aa14d13f-da34-4b61-ec39-0606a78d3915"
       },
       "id": "JeARvWoucBZc",
-      "execution_count": 5,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -600,10 +653,10 @@
           "base_uri": "https://localhost:8080/"
         },
         "id": "1IfM5-KEco1O",
-        "outputId": "99de4bc6-756a-4699-d341-4f210e6aad8a"
+        "outputId": "7b22bc36-0542-4ee1-d104-b2dcc7b6e85f"
       },
       "id": "1IfM5-KEco1O",
-      "execution_count": 6,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -662,14 +715,14 @@
     },
     {
       "cell_type": "code",
-      "execution_count": 7,
+      "execution_count": null,
       "id": "9b7b3731",
       "metadata": {
         "colab": {
           "base_uri": "https://localhost:8080/"
         },
         "id": "9b7b3731",
-        "outputId": "32fd9b72-b34a-4dac-8423-75eaccce6a1a"
+        "outputId": "996169a0-74c2-49eb-f366-8f1615f7a0c4"
       },
       "outputs": [
         {
@@ -714,10 +767,10 @@
           "base_uri": "https://localhost:8080/"
         },
         "id": "ryPhgus-dfmG",
-        "outputId": "b251285f-76a8-4213-c00b-0df5da14ba5c"
+        "outputId": "8c07fa0a-59e1-49dd-a12e-bab5813d95ed"
       },
       "id": "ryPhgus-dfmG",
-      "execution_count": 8,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -771,10 +824,10 @@
           "base_uri": "https://localhost:8080/"
         },
         "id": "L1APtB7weU7Z",
-        "outputId": "1abb622b-9830-4d2f-d104-9ec02d7e4c3f"
+        "outputId": "d8aa62b6-824e-4db6-d317-07fcfa7d436b"
       },
       "id": "L1APtB7weU7Z",
-      "execution_count": 9,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -841,10 +894,10 @@
           "height": 963
         },
         "id": "2SIHkolNfewm",
-        "outputId": "f8d742e3-8834-4c88-de14-b5f3fa844536"
+        "outputId": "95fa2e25-b97a-4407-9a3e-84f1fa484676"
       },
       "id": "2SIHkolNfewm",
-      "execution_count": 10,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -919,10 +972,10 @@
           "base_uri": "https://localhost:8080/"
         },
         "id": "IlRr46L1gE1r",
-        "outputId": "c1993ac8-14d1-459f-ed38-ff63419cbfa4"
+        "outputId": "c6de8cc9-4516-41c3-ac86-a507df7f813f"
       },
       "id": "IlRr46L1gE1r",
-      "execution_count": 11,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -965,10 +1018,10 @@
           "base_uri": "https://localhost:8080/"
         },
         "id": "1SSHqE7ghJuy",
-        "outputId": "7aa8890d-a265-4acd-e00f-c186a73a1489"
+        "outputId": "d1b153b4-8fe7-4a18-88c8-dc164c626f11"
       },
       "id": "1SSHqE7ghJuy",
-      "execution_count": 12,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -984,6 +1037,21 @@
           ]
         }
       ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "| Problema | Righe | Decisione | Perché |\n",
+        "|---|---|---|---|\n",
+        "| Campagne senza esito definitivo | 8.207 | escluse | non so come sono finite |\n",
+        "| Durata fuori da 1-90 giorni | 495 | escluse | date sbagliate (1970) o oltre il massimo |\n",
+        "| `launched` contiene l'ora, `deadline` no | tutte | `.dt.normalize()` | altrimenti la durata perde un giorno |\n",
+        "| Pochi obiettivi enormi | tutte | logaritmo | pochi casi deciderebbero il risultato |"
+      ],
+      "metadata": {
+        "id": "kXA16C4pKb1r"
+      },
+      "id": "kXA16C4pKb1r"
     },
     {
       "cell_type": "markdown",
@@ -1010,14 +1078,14 @@
     },
     {
       "cell_type": "code",
-      "execution_count": 13,
+      "execution_count": null,
       "id": "57f89ce8",
       "metadata": {
         "colab": {
           "base_uri": "https://localhost:8080/"
         },
         "id": "57f89ce8",
-        "outputId": "ac2f6264-d47d-4925-f46f-84cf7128afa3"
+        "outputId": "4d433c5c-54ff-4ccc-ee58-918f1052b6ea"
       },
       "outputs": [
         {
@@ -1098,10 +1166,10 @@
           "height": 782
         },
         "id": "9cU32AIgkVD0",
-        "outputId": "b5239f4c-cd08-4b4e-ec79-9c0af49a2bda"
+        "outputId": "799eab20-50cf-42eb-c0f2-f9f316c593a6"
       },
       "id": "9cU32AIgkVD0",
-      "execution_count": 14,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -1167,10 +1235,10 @@
           "base_uri": "https://localhost:8080/"
         },
         "id": "3l-bsiDyk8Xv",
-        "outputId": "718dd225-d9b6-4681-d7e9-2b56435218de"
+        "outputId": "5637bdce-e6c1-4ebd-a22a-3cbbfacbfcf9"
       },
       "id": "3l-bsiDyk8Xv",
-      "execution_count": 15,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -1190,7 +1258,7 @@
     {
       "cell_type": "markdown",
       "source": [
-        "Risposta: le campagne brevi riescono più spesso (49%) e quelle di 60 giorni meno di tutte (19%), ma la discesa non è regolare: 30 giorni (32%) va peggio di 31-59 (40%). E chi sceglie 60 giorni chiede anche di più. Per separare le due cose serve una regressione.Isolare 30 e 60 nella durata dei giorni, è un'ottima intuizione analitica perchè la maggior parte dei progetti hanno tali scadenze tonde"
+        "Risposta: le campagne brevi riescono più spesso (49%) e quelle di 60 giorni meno di tutte (19%), ma la discesa non è regolare: 30 giorni (32%) va peggio di 31-59 (40%). E chi sceglie 60 giorni chiede anche di più. Per separare le due cose serve una regressione.Isolare 30 e 60 nella durata dei giorni, è un'ottima intuizione analitica perchè la maggior parte dei progetti hanno tali scadenze tonde. Ho isolato 30 e 60 perchè più della metà dei progetti ha una di queste due durate"
       ],
       "metadata": {
         "id": "Gq23nFYElOq8"
@@ -1213,10 +1281,10 @@
           "base_uri": "https://localhost:8080/"
         },
         "id": "xbSqkiMclvZl",
-        "outputId": "8f43975c-4324-43a2-8250-3931bb584d10"
+        "outputId": "d2493528-1958-4a6c-9ca7-ffec6c6677fa"
       },
       "id": "xbSqkiMclvZl",
-      "execution_count": 16,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -1230,8 +1298,8 @@
             "Dep. Variable:                success   No. Observations:               369959\n",
             "Model:                          Logit   Df Residuals:                   369942\n",
             "Method:                           MLE   Df Model:                           16\n",
-            "Date:                Tue, 29 Dec 2026   Pseudo R-squ.:                 0.07502\n",
-            "Time:                        18:10:53   Log-Likelihood:            -2.2393e+05\n",
+            "Date:                Fri, 25 Dec 2026   Pseudo R-squ.:                 0.07502\n",
+            "Time:                        23:39:07   Log-Likelihood:            -2.2393e+05\n",
             "converged:                       True   LL-Null:                   -2.4210e+05\n",
             "Covariance Type:            nonrobust   LLR p-value:                     0.000\n",
             "====================================================================================================\n",
@@ -1263,7 +1331,7 @@
     {
       "cell_type": "markdown",
       "source": [
-        "I coeff. sono altamente significativi. Il segno è negativo sia per ln_goal sia per durata_giorni, quindi l'aumentare degli obiettivi e della durata portano a meno successi di finanziamento (gli effetti però non sono lineari come si vede nella cella successiva). L'intervallo di confidenza non contiene lo 0, quindi il segno è chiaro e le righe sono le stesse viste all'inizio   In sintesi, chi chiede più soldi e chi tiene aperta la campagna piu a lungo, ha meno possibilità di successo e lo notiamo dalla regressione.                                          Inoltre i settori con coefficiente positivo, hanno una probabilità di successo significatamente **più alta**"
+        "I coeff. sono altamente significativi. Il segno è negativo sia per ln_goal sia per durata_giorni, quindi l'aumentare degli obiettivi e della durata portano a meno successi di finanziamento (gli effetti però non sono lineari come si vede nella cella successiva). L'intervallo di confidenza non contiene lo 0, quindi il segno è chiaro e le righe sono le stesse viste all'inizio   In sintesi, chi chiede più soldi e chi tiene aperta la campagna piu a lungo, ha meno possibilità di successo e lo notiamo dalla regressione.                                          Inoltre i settori con coefficiente positivo, hanno una probabilità di successo significatamente **più alta**. Isettori con coefficiente positivo hanno una probabilità di successo più alta di Art che è il settore di riferimento"
       ],
       "metadata": {
         "id": "4hMXEzEjl4Oi"
@@ -1281,10 +1349,10 @@
           "base_uri": "https://localhost:8080/"
         },
         "id": "2glKnVlWmSCW",
-        "outputId": "c7e5e6cc-96c2-43bd-aa38-6516e8a6e85c"
+        "outputId": "e213422b-371a-48e8-d6c8-592da48e29cd"
       },
       "id": "2glKnVlWmSCW",
-      "execution_count": 17,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -1306,24 +1374,6 @@
         "id": "YH4wPCt1mWQb"
       },
       "id": "YH4wPCt1mWQb"
-    },
-    {
-      "cell_type": "code",
-      "source": [],
-      "metadata": {
-        "id": "PrkSldoOmiK6"
-      },
-      "id": "PrkSldoOmiK6",
-      "execution_count": 17,
-      "outputs": []
-    },
-    {
-      "cell_type": "markdown",
-      "source": [],
-      "metadata": {
-        "id": "bdLjm2WvnAdc"
-      },
-      "id": "bdLjm2WvnAdc"
     },
     {
       "cell_type": "code",
@@ -1353,10 +1403,10 @@
           "height": 622
         },
         "id": "W7VT93NZn6LW",
-        "outputId": "753f642c-3a3b-45fc-d9fe-de03394f67b1"
+        "outputId": "d192b5bb-8c41-462c-d002-580c440d5d7c"
       },
       "id": "W7VT93NZn6LW",
-      "execution_count": 18,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -1408,7 +1458,7 @@
     },
     {
       "cell_type": "code",
-      "execution_count": 19,
+      "execution_count": null,
       "id": "bf95c4ee",
       "metadata": {
         "colab": {
@@ -1416,7 +1466,7 @@
           "height": 670
         },
         "id": "bf95c4ee",
-        "outputId": "a16cc0d4-b056-4606-f3cc-a5fe5a070a48"
+        "outputId": "0036be1f-c4dd-4725-cc83-1b8ebc5c4cfb"
       },
       "outputs": [
         {
@@ -1495,7 +1545,7 @@
     },
     {
       "cell_type": "code",
-      "execution_count": 20,
+      "execution_count": null,
       "id": "c4d73f3b",
       "metadata": {
         "id": "c4d73f3b"
@@ -1512,7 +1562,7 @@
         "id": "613e12c2"
       },
       "source": [
-        "*Note:* **La risposta**: a parità di settore, raddoppiare l'obiettivo si accompagna a circa 3,8 punti percentuali in meno di probabilità di successo e dieci giorni in più a circa 3,3 in meno.                                **Quanto ne sono sicuro**. Molto sull'obiettivo perchè il calo si ripeete in oogni classe, meno sulla durata perchè tra 30 e 45 giorni non cambia quasi nulla e il peggioramento netto è a 60        **Cosa non posso dire**. che siano cause: obiettivo e durata li sceglie il creatore e chi ha più esperienza potrebbe scegliere meglio e riuscier per altri motivi che qui non si vedono."
+        "*Note:* 1)**La risposta**: a parità di settore, raddoppiare l'obiettivo si accompagna a circa 3,8 punti percentuali in meno di probabilità di successo e dieci giorni in più a circa 3,3 in meno.                                2)**Quanto ne sono sicuro**. Molto sull'obiettivo perchè il calo si ripeete in oogni classe, meno sulla durata perchè tra 30 e 45 giorni non cambia quasi nulla e il peggioramento netto è a 60        3)**Cosa non posso dire**. che siano cause: obiettivo e durata li sceglie il creatore e chi ha più esperienza potrebbe scegliere meglio e riuscier per altri motivi che qui non si vedono."
       ]
     },
     {
@@ -1529,21 +1579,21 @@
     },
     {
       "cell_type": "code",
-      "execution_count": 21,
+      "execution_count": null,
       "id": "f4b869ef",
       "metadata": {
         "colab": {
           "base_uri": "https://localhost:8080/"
         },
         "id": "f4b869ef",
-        "outputId": "7136a4e7-6b97-4951-ee7b-98241dc2625f"
+        "outputId": "f0877446-d5e8-452b-f00d-8288d1782800"
       },
       "outputs": [
         {
           "output_type": "stream",
           "name": "stdout",
           "text": [
-            "Overwriting progetto.py\n"
+            "Writing progetto.py\n"
           ]
         }
       ],
@@ -1552,8 +1602,8 @@
         "%%writefile progetto.py\n",
         "\"\"\"Obiettivo, durata e successo delle campagne Kickstarter.\n",
         "\n",
-        "Autore: [NOME E COGNOME]\n",
-        "Data: [DATA]\n",
+        "Autore: Mattia Spaccarotella\n",
+        "Data: 29/12/2026\n",
         "Dati: ks-projects-201801.csv\n",
         "      https://www.kaggle.com/datasets/kemical/kickstarter-projects\n",
         "Cosa fa: pulisce i dati, stima un logit a parità di settore, stampa di quanto\n",
@@ -1633,6 +1683,18 @@
     {
       "cell_type": "code",
       "source": [
+        "!python progetto.py"
+      ],
+      "metadata": {
+        "id": "XQeewKGPO4R4"
+      },
+      "id": "XQeewKGPO4R4",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
         "%%writefile requirements.txt\n",
         "pandas\n",
         "numpy\n",
@@ -1641,23 +1703,11 @@
         "kagglehub"
       ],
       "metadata": {
-        "colab": {
-          "base_uri": "https://localhost:8080/"
-        },
-        "id": "b4cK4ECeCJU6",
-        "outputId": "43e25d79-392d-46bd-f78b-770bf87baebb"
+        "id": "fVIxvtI8O9CC"
       },
-      "id": "b4cK4ECeCJU6",
-      "execution_count": 22,
-      "outputs": [
-        {
-          "output_type": "stream",
-          "name": "stdout",
-          "text": [
-            "Writing requirements.txt\n"
-          ]
-        }
-      ]
+      "id": "fVIxvtI8O9CC",
+      "execution_count": null,
+      "outputs": []
     },
     {
       "cell_type": "markdown",
@@ -1666,13 +1716,14 @@
         "id": "5910486a"
       },
       "source": [
-        "*Note:* ..."
+        "*Note:* lo script riparte da zero e stampa le stesse probabilità della sezione 4. requiriments elenca le librerie che servono per rifare l'analisi da altro pc o in altra data"
       ]
     }
   ],
   "metadata": {
     "colab": {
-      "provenance": []
+      "provenance": [],
+      "include_colab_link": true
     },
     "kernelspec": {
       "display_name": "Python 3",
