@@ -1,11 +1,11 @@
 """Obiettivo, durata e successo delle campagne Kickstarter.
 
-Autore: [Mattia Spaccarotella]
-Data: [29 Dicembre 2026]
+Autore: Mattia Spaccarotella
+Data: 29/12/2026
 Dati: ks-projects-201801.csv
       https://www.kaggle.com/datasets/kemical/kickstarter-projects
-Cosa fa: pulisce i dati, stima un logit a parità di settore, stampa di quanto
-         cambia la probabilità di successo e salva risultati.csv e grafico.png
+Cosa fa: pulisce i dati, stima un logit a parità di settore, stampa gli
+         effetti marginali e le probabilità stimate e salva risultati.csv e grafico.png
 """
 import shutil
 from pathlib import Path
@@ -30,13 +30,6 @@ def pulisci(tabella):
     return d
 
 
-def cambia(modello, dati, colonna, aumento):
-    """Variazione media della probabilità, in punti percentuali."""
-    dopo = dati.copy()
-    dopo[colonna] = dopo[colonna] + aumento
-    return (modello.predict(dopo) - modello.predict(dati)).mean() * 100
-
-
 # 1. carica i dati
 file = Path("ks-projects-201801.csv")
 if not file.exists():
@@ -54,13 +47,21 @@ print("Righe dopo la pulizia:", len(df))
 modello = smf.logit("success ~ ln_goal + durata_giorni + C(main_category)", data=df).fit(disp=False)
 print("Osservazioni nel modello:", int(modello.nobs))
 
-# 4. risultati in punti percentuali
-risultati = pd.DataFrame([
-    {"cambiamento": "obiettivo raddoppiato", "punti_percentuali": cambia(modello, df, "ln_goal", np.log(2))},
-    {"cambiamento": "dieci giorni in più", "punti_percentuali": cambia(modello, df, "durata_giorni", 10)},
-]).round(1)
-risultati.to_csv("risultati.csv", index=False)
-print(risultati.to_string(index=False))
+# 4. effetti marginali medi (punti percentuali) e probabilità di successo stimate
+effetti = modello.get_margeff().summary_frame()
+print((effetti.loc[["ln_goal", "durata_giorni"], "dy/dx"] * 100).round(2))
+
+righe = []
+for giorni in [30, 60]:
+    for obiettivo in [500, 1_000, 5_000, 10_000, 50_000, 100_000]:
+        ipotesi = df[["main_category"]].copy()
+        ipotesi["ln_goal"] = np.log(obiettivo)
+        ipotesi["durata_giorni"] = giorni
+        righe.append({"obiettivo": obiettivo, "giorni": giorni, "probabilita": modello.predict(ipotesi).mean() * 100})
+
+curve = pd.DataFrame(righe).pivot_table(index="obiettivo", columns="giorni", values="probabilita").round(1)
+curve.to_csv("risultati.csv")
+print(curve)
 
 # 5. grafico: campagne riuscite per obiettivo, a 30, 45 e 60 giorni
 df["classe_obiettivo"] = pd.cut(df["usd_goal_real"],

@@ -13,12 +13,15 @@ Solo **36 campagne su 100** ce la fanno. Questo progetto prova a capire se quell
 
 ## La risposta in trenta secondi
 
-**Sì, c'entrano.** Confrontando campagne dello stesso settore:
+**Sì, c'entrano.** Ecco la probabilità di riuscire stimata dal modello, a parità di settore:
 
-| Se una campagna... | ...la probabilità di riuscire cambia di |
-|---|---|
-| chiede il **doppio** dei soldi | **−3,8 punti percentuali** |
-| dura **dieci giorni in più** | **−3,3 punti percentuali** |
+| Se chiedi... | ...e la campagna dura 30 giorni | ...e dura 60 giorni |
+|---|---|---|
+| 500 dollari | **52%** | **40%** |
+| 10.000 dollari | **33%** | **24%** |
+| 100.000 dollari | **22%** | **15%** |
+
+Più chiedi, più la probabilità scende. E a parità di cifra, la campagna più lunga parte sempre svantaggiata: in media, **ogni giorno in più** si accompagna a circa **0,34 punti percentuali in meno**, e chiedere **il 10% in più** a circa **0,5 in meno**.
 
 La campagna riuscita "tipica" (la mediana) aveva chiesto **3.838 dollari**. Quella fallita ne aveva chiesti **7.500**. Quella ritirata prima della fine, **10.000**.
 
@@ -62,7 +65,7 @@ Non le ho usate tutte, ed è giusto dire perché:
 2. **Poi la pulizia.** Trova, decidi, correggi, verifica: ogni riga tolta è contata e motivata nel notebook.
 3. **Poi i confronti semplici.** Mediane, settori, classi di durata.
 4. **Poi il modello.** Chi chiede tanto spesso sta anche in un settore difficile. Una regressione logistica separa le due cose e confronta campagne *a parità di settore*.
-5. **Infine una controprova.** Ho rifatto i conti con una regressione lineare: stessi numeri, −3,8 e −3,3.
+5. **Infine la traduzione.** I coefficienti di una regressione logistica dicono il segno, ma non si leggono come probabilità. Li ho tradotti in due modi: con gli effetti marginali medi (`get_margeff()`: −5,56 punti percentuali per il logaritmo dell'obiettivo, −0,34 per ogni giorno) e chiedendo al modello *quante campagne riuscirebbero se tutte avessero lo stesso obiettivo e la stessa durata*. La tabella in alto è la sua risposta.
 
 ### Due trappole che non danno errore
 
@@ -74,6 +77,7 @@ Non le ho usate tutte, ed è giusto dire perché:
 - **Non dicono che abbassare l'obiettivo farà riuscire la tua campagna.** Obiettivo e durata li sceglie il creatore: chi ha esperienza potrebbe scegliere cifre realistiche *e* riuscire per altri motivi. È un'associazione, non una causa.
 - **Non dicono perché.** Una cifra alta può spaventare i finanziatori, oppure essere semplicemente più lontana da raggiungere. Qui le due cose non si distinguono.
 - **Non vedono tutto.** La qualità dell'idea, il video, gli amici che condividono il link: niente di questo è nel file.
+- **Il modello è ottimista sulle cifre alte.** Tra 50.000 e 100.000 dollari, a 30 giorni, riesce davvero solo il 12% delle campagne: meno di quanto stima. Per questo il grafico mostra i dati osservati.
 - **Non parlano di oggi.** Si fermano a gennaio 2018.
 
 ## Rifallo da te
@@ -87,7 +91,7 @@ pip install -r requirements.txt
 python progetto.py
 ```
 
-Se in fondo leggi `-3.8` e `-3.3`, hai rifatto la mia analisi.
+Se leggi `-5.56` e `-0.34`, e poi una tabella che va da `52.0` a `14.8`, hai rifatto la mia analisi.
 
 ## Cosa trovi in questa cartella
 
